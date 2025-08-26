@@ -1,0 +1,1 @@
+Consider how the program handles the case where an Excel file contains only one sheet. Should it apply both the first sheet and last sheet rules to this single sheet?

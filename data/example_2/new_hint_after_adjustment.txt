@@ -1,0 +1,1 @@
+Review the regular expression for capturing the ‘request’ part of the log. Does it correctly account for all types of HTTP methods and the variability in the request paths and protocols?

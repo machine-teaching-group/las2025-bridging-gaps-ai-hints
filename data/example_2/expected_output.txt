@@ -1,0 +1,1 @@
+The output should be a list of 979 dictionaries, each containing details of a log in the following format: {"host": "146.204.224.152", "user_name": "feest6811", "time": "21/Jun/2019:15:45:24 -0700", "request": "POST /incentivize HTTP/1.1"}

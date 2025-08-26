@@ -1,0 +1,32 @@
+The data you will be using is the FOIA data gathered from the city of Ann Arbor on parking tickets. The repository is made up of a set of Excel files which you're going to have to figure out how to load into a pandas `DataFrame` (time to check the APIs!). The files may have more than one sheet in them.
+Write the code to create a single `DataFrame` object in a function called `load_ticket_data()`. This function should return the full dataframe and take no parameters (you can assume the ticket files are in the same directory as your assignment notebook). Column labels should be as follows:
+
+`['Ticket #', 'Badge', 'Issue Date', 'IssueTime', 'Plate', 'State', 'Make', 'Model', 'Violation', 'Description', 'Location', 'Meter', 'Fine', 'Penalty']`
+
+Here are some hints.
+- Be sure to scroll through every single sheet to make sure what rows should be dropped.
+- Make sure to exclude unnecessary footers and headers from the datafile.
+- Check if your header labels are correct.
+
+Template code:
+```
+def load_ticket_data():
+    import xlrd
+    import pandas as pd
+    import numpy as np
+    import re
+
+    # Filter all warnings. If you would like to see the warnings, please comment the two lines below.
+    import warnings
+    warnings.filterwarnings('ignore')
+    
+    # YOUR CODE HERE
+```
+
+Resources:
+All the data files are placed at `./`. Their names are `AnnArbor-TicketViolation2015.xls`, `AnnArbor-TicketViolation2016.xls`, `AnnArbor-TicketViolation2017.xls`, `AnnArbor-TicketViolation2018.xls`, `AnnArbor-TicketViolation2019.xls`, and `AnnArbor-TicketViolation-jan2020.xls`.
+In each file, the first sheet starts with a header line that need to be excluded. Then there is a column-label line containing column names of your resulting dataframe. Note that other sheets don't have this column-label line.
+In each file, the last sheet ends with one footer line at the bottom that should also be excluded.
+In each file, all sheets that are not the first and the last sheet contain neither a header line nor a footer line.
+A file may contain one or multiple sheets. If a file contains one sheet, this sheet acts as both the first and the last sheet.
+You are only allowed to use the built-in Python modules and the following libraries: `numpy`, `pandas`, `xlrd`, and `re`. Don't use other libraries.

@@ -1,0 +1,1 @@
+The output should be a data-frame (pd.DataFrame). It has 7158 rows and 14 columns, satisfying all test cases.

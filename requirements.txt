@@ -1,0 +1,8 @@
+natsort==8.4.0
+numpy==1.26.4
+openai==1.101.0
+requests==2.31.0
+tqdm==4.66.2
+pandas==2.3.2
+Pygments==2.14.0
+xlrd==2.0.1
